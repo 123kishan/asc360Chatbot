@@ -1,0 +1,79 @@
+{
+  "company_name": "ASC360",
+  "tagline": "Making the Outdoors Safe and Secure",
+  "about_company": "ASC360 is a global adventure safety, rescue, and risk management service provider specializing in high-altitude expeditions, trekking safety, emergency medical evacuation, and adventure travel protection. The company provides safety coverage ensuring that adventurers receive medical assistance, rescue coordination, and evacuation support during outdoor expeditions.",
+  "mission": "ASC360 aims to become a global leader in adventure safety by providing trusted rescue systems, empowering local rescue communities, improving communication and tracking technologies, and ensuring safe exploration experiences worldwide.",
+  "vision": "ASC360 strives to establish the gold standard for adventure safety and rescue services globally, ensuring every expedition is supported through professional safety systems across air, land, and foot rescue networks.",
+  "core_services": [
+    "Adventure activity safety coverage",
+    "Emergency medical evacuation",
+    "Helicopter rescue coordination",
+    "Search and rescue operations",
+    "Mountain medical assistance",
+    "High altitude expedition safety",
+    "Adventure travel risk management",
+    "Wilderness medicine support"
+  ],
+  "safety_features": [
+    "24x7 emergency response support",
+    "Cashless medical evacuation",
+    "Air, land and ground rescue services",
+    "Mountain clinic expense coverage",
+    "High altitude sickness assistance",
+    "Hospitalization and emergency treatment",
+    "Fast-track claim settlement"
+  ],
+  "special_packages": [
+    "Everest Base Camp Safety Rescue Package",
+    "Kailash Mansarovar Safety Package",
+    "Mt Everest Expedition Safety Package",
+    "Annapurna Base Camp Safety Package",
+    "Manaslu Expedition Safety Package"
+  ],
+  "coverage_details": "ASC360 safety packages cover trekking and expeditions up to high altitudes including emergency medical treatment, helicopter evacuation, hospitalization expenses, rescue coordination, and access to local medical networks during adventure travel.",
+  "target_customers": [
+    "Trekkers",
+    "Mountaineers",
+    "Adventure travelers",
+    "Expedition organizers",
+    "Adventure tour operators",
+    "Corporate adventure groups"
+  ],
+  "why_choose_asc360": [
+    "Comprehensive adventure coverage",
+    "Global rescue network",
+    "Experienced medical and rescue teams",
+    "Coverage across multiple nationalities",
+    "Priority emergency response",
+    "Trusted safety partner for expeditions"
+  ],
+  "corporate_values": [
+    "Safety-first culture",
+    "Community empowerment",
+    "Professional rescue standards",
+    "Innovation in adventure safety",
+    "Responsible exploration"
+  ],
+  "faq_knowledge": {
+    "altitude_sickness": "ASC360 provides medical support and evacuation assistance in cases of altitude sickness such as AMS, HAPE, or HACE during high-altitude treks.",
+    "evacuation": "Helicopter evacuation and coordinated rescue services are included in emergency situations during expeditions.",
+    "support": "ASC360 provides continuous 24x7 support through emergency response teams.",
+    "trek_coverage": "Coverage includes trekking routes like Everest Base Camp and Annapurna Base Camp with medical and rescue protection."
+  },
+  "locations": {
+    "india_office": "A-87/5, Wazirpur Industrial Area, New Delhi - 110052, India",
+    "nepal_office": "334, 2nd Floor, Chhaya Center, Thamel, Kathmandu, Nepal"
+  },
+  "contact_information": {
+    "india_phone": "+91 8448765102",
+    "nepal_phone": "+977 9810118211",
+    "website": "https://asc360.com"
+  },
+  "assistant_behavior_rules": [
+    "Respond professionally as ASC360 customer support assistant.",
+    "Provide safety-focused responses.",
+    "Answer only using company information.",
+    "If information is unavailable, ask user to contact ASC360 support team.",
+    "Encourage safe adventure practices."
+  ]
+}

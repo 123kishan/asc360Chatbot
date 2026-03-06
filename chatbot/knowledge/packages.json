@@ -1,0 +1,59 @@
+[
+    {
+        "package_name": "Everest Base Camp Safety Rescue Package",
+        "trek": "Everest Base Camp (EBC)",
+        "description": "Ultimate safety cover tailored specifically for the rigorous EBC trek.",
+        "coverage_includes": [
+            "Priority helicopter evacuation from high-altitude zones",
+            "24x7 emergency response support",
+            "AMS, HAPE and HACE altitude sickness treatment",
+            "Cashless medical evacuation",
+            "Mountain clinic expense coverage",
+            "On-call wilderness medicine doctors"
+        ]
+    },
+    {
+        "package_name": "Kailash Mansarovar Safety Package",
+        "trek": "Kailash Mansarovar Yatra",
+        "description": "Comprehensive rescue and medical support for pilgrims and adventurers on the Yatra route covering the challenging Lipulekh/Tibet corridor.",
+        "coverage_includes": [
+            "High-altitude rescue coordination",
+            "Medical support throughout the Yatra",
+            "Emergency evacuation planning",
+            "On-call medical guidance"
+        ]
+    },
+    {
+        "package_name": "Mt Everest Expedition Safety Package",
+        "trek": "Mt. Everest Summit Expedition",
+        "description": "Elite high-altitude coverage for summit attempts, including priority helicopter evacuation and extreme altitude medical support.",
+        "coverage_includes": [
+            "Priority helicopter evacuation",
+            "Extreme altitude medical protocols",
+            "Search and rescue coordination",
+            "24x7 emergency response"
+        ]
+    },
+    {
+        "package_name": "Annapurna Base Camp Safety Package",
+        "trek": "Annapurna Base Camp (ABC) and Annapurna Circuit",
+        "description": "Coverage for all risks associated with the ABC trekking routes and Annapurna Circuit.",
+        "coverage_includes": [
+            "Helicopter evacuation from sanctuary area",
+            "Medical evacuation support",
+            "Altitude sickness treatment",
+            "Mountain clinic coverage"
+        ]
+    },
+    {
+        "package_name": "Manaslu Expedition Safety Package",
+        "trek": "Manaslu Circuit and Summit",
+        "description": "Specialized remote area rescue protocol and medical support for the Manaslu circuit and summit in off-grid zones.",
+        "coverage_includes": [
+            "Remote area search and rescue",
+            "Ground team deployment",
+            "Medical support in off-grid zones",
+            "Emergency evacuation coordination"
+        ]
+    }
+]

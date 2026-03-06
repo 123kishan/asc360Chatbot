@@ -1,0 +1,34 @@
+[
+    {
+        "service_name": "Adventure activity safety coverage",
+        "description": "Comprehensive outdoor coverage for trekkers, explorers, and adventure enthusiasts."
+    },
+    {
+        "service_name": "Emergency medical evacuation",
+        "description": "Swift land, air, and foot evacuation transporting you safely from remote terrains to top-tier care."
+    },
+    {
+        "service_name": "Helicopter rescue coordination",
+        "description": "Elite aerial rescue teams reaching where few can, delivering life-saving support miles away."
+    },
+    {
+        "service_name": "Search and rescue operations",
+        "description": "Dedicated ground and local rescue teams deployed for immediate crisis response."
+    },
+    {
+        "service_name": "Mountain medical assistance",
+        "description": "Expert medical response and training for toughest terrains via mountain medical clinics."
+    },
+    {
+        "service_name": "High altitude expedition safety",
+        "description": "Specialized risk management and health monitoring for high-altitude ascents."
+    },
+    {
+        "service_name": "Adventure travel risk management",
+        "description": "Proactive safety measures and customized planning for extreme expeditions."
+    },
+    {
+        "service_name": "Wilderness medicine support",
+        "description": "On-Call doctors and mobile medical teams available 24/7."
+    }
+]

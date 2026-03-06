@@ -1,0 +1,59 @@
+{
+    "company_name": "ASC360",
+    "tagline": "Making the Outdoors Safe and Secure",
+    "about": "ASC360 is a global adventure safety, rescue, and risk management service provider specializing in high-altitude expeditions, trekking safety, emergency medical evacuation, and adventure travel protection. The company provides safety coverage ensuring that adventurers receive medical assistance, rescue coordination, and evacuation support during outdoor expeditions.",
+    "mission": "ASC360 aims to become a global leader in adventure safety by providing trusted rescue systems, empowering local rescue communities, improving communication and tracking technologies, and ensuring safe exploration experiences worldwide.",
+    "vision": "ASC360 strives to establish the gold standard for adventure safety and rescue services globally, ensuring every expedition is supported through professional safety systems across air, land, and foot rescue networks.",
+    "coverage_scope": {
+        "primary_regions": [
+            "Nepal — Everest, Annapurna, Manaslu, Langtang regions",
+            "Kailash Mansarovar Yatra (Nepal-Tibet corridor)"
+        ],
+        "coverage_note": "ASC360 primarily operates in the Himalayan region with rescue networks across Nepal. For expeditions in other regions, custom safety planning is available on request.",
+        "nationalities_covered": "80+ nationalities served"
+    },
+    "target_customers": [
+        "Individual trekkers and hikers",
+        "Mountaineers and climbers",
+        "Adventure travelers",
+        "Expedition organizers",
+        "Adventure tour operators",
+        "Corporate adventure groups and team-building events",
+        "Pilgrim groups (e.g., Kailash Mansarovar Yatris)"
+    ],
+    "corporate_services": {
+        "description": "ASC360 provides customized safety solutions for corporate adventure events, group expeditions, and team-building activities in outdoor environments.",
+        "offerings": [
+            "Group safety coverage packages",
+            "Dedicated rescue coordination for teams",
+            "Team medical support and evacuation planning",
+            "Risk assessment and safety briefings",
+            "Bulk coverage for tour operators"
+        ]
+    },
+    "why_choose_us": [
+        "Only company dedicated to adventure safety and rescue — not general travel insurance",
+        "Comprehensive adventure coverage across air, land, and foot rescue",
+        "Global rescue network with local teams in the Himalayas",
+        "Experienced medical and rescue teams specializing in high-altitude emergencies",
+        "Coverage across 80+ nationalities",
+        "Priority emergency response with helicopter evacuation",
+        "Trusted safety partner for professional expedition companies",
+        "Cashless medical evacuation — no out-of-pocket expenses during emergencies",
+        "24x7 on-call wilderness medicine doctors",
+        "Fast-track claim settlement"
+    ],
+    "not_provided": [
+        "General travel insurance for flights and hotels",
+        "Baggage insurance",
+        "Flight cancellation coverage",
+        "Hotel booking services"
+    ],
+    "corporate_values": [
+        "Safety-first culture",
+        "Community empowerment",
+        "Professional rescue standards",
+        "Innovation in adventure safety",
+        "Responsible exploration"
+    ]
+}

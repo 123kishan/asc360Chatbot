@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASC360 - Live AI Chatbot Demo</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f6f9;
+            color: #333;
+            background-image: url('https://images.unsplash.com/photo-1522163182402-834f871fd851?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+
+        .overlay {
+            background: rgba(0, 0, 0, 0.6);
+            min-height: 100vh;
+            padding-bottom: 50px;
+        }
+
+        .header {
+            background-color: rgba(0, 86, 179, 0.9);
+            color: white;
+            padding: 2.5rem;
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            font-weight: 300;
+        }
+
+        .content {
+            max-width: 800px;
+            margin: 40px auto;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            color: #0056b3;
+            border-bottom: 2px solid #0056b3;
+            padding-bottom: 10px;
+        }
+
+        .alert {
+            background: #e8f4fd;
+            color: #0c5460;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border-left: 5px solid #0056b3;
+            font-size: 1.1rem;
+            line-height: 1.5;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: #d32f2f;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="overlay">
+        <div class="header">
+            <h1>ASC360</h1>
+            <p>Best Travel Insurance Experts for Extreme & Adventure Sports</p>
+        </div>
+
+        <div class="content">
+            <h2>Live Manager Demo</h2>
+            <div class="alert">
+                <strong>Important for the Demo:</strong> Click the floating blue chat bubble in the bottom right corner
+                to interact with the ASC360 AI Assistant.
+                <br><br>
+                Try asking it about:
+                <ul>
+                    <li><span class="highlight">"What are your packages?"</span> or "Tell me about Everest"</li>
+                    <li><span class="highlight">"What services do you provide?"</span></li>
+                    <li><span class="highlight">"What are the benefits?"</span></li>
+                </ul>
+            </div>
+            <p>This page acts as a simulated testing environment showing how the final React/JS widget looks on your
+                website.</p>
+        </div>
+    </div>
+
+    <!-- Inject the Chatbot Widget -->
+    <script src="chat-widget.js"></script>
+</body>
+
+</html>
